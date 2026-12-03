@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/nxc_extensions",
+    "description": "eZ Publish 4.x extension which provides the ability to set extensions order in the admin",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/nxc_extensions",
+    "authors": [
+        {
+            "name": "nxc",
+            "homepage": "https://github.com/nxc",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/nxc_extensions/issues",
+        "source": "https://github.com/se7enxweb/nxc_extensions"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "deprecated" },
+        "installer-name": "nxc_extensions",
+        "exponential-extension-name": "nxc_extensions",
+        "ezpublish-legacy-extension-name": "nxc_extensions"
+    }
+}

@@ -10,6 +10,7 @@ class nxc_extensionsInfo {
 		return array(
 			'Name'      => 'NXC Extensions',
 			'Version'   => '1.0',
+			'Official status'   => 'Deprecated',
 			'Author'    => 'SD / NXC International SA',
 			'Copyright' => 'Copyright &copy; 2010 <a href="http://nxc.no" target="blank">NXC Consulting</a>'
 		);
